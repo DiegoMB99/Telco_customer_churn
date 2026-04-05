@@ -1,0 +1,36 @@
+# Data - never upload raw data to GitHub
+data/
+*.csv
+*.xlsx
+*.json
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (demasiado pesados para GitHub)
+*.pkl
+*.joblib
+*.h5
+
+# Environment variables
+.env
